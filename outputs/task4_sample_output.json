@@ -1,0 +1,292 @@
+{
+  "note": "Retrieval and cosine similarity scores were generated using the REAL Sentence Transformers model (all-MiniLM-L6-v2) and persistent ChromaDB. Answers use the explicit offline extractive context preview because no GEMINI_API_KEY was set in the environment during automated sample generation.",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "chunk_size": 500,
+  "chunk_overlap": 50,
+  "top_k": 3,
+  "min_similarity_threshold": 0.25,
+  "indexed_chunks": 46,
+  "total_questions": 10,
+  "results": [
+    {
+      "user_query": "How do I inspect a conveyor belt?",
+      "context_sufficient": true,
+      "mode": "offline_context_preview",
+      "top_source": "maintenance_manual.txt",
+      "top_similarity_score": 0.7841,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "maintenance_manual.txt",
+          "chunk_id": "maintenance_manual.txt_chunk_1",
+          "similarity_score": 0.7841
+        },
+        {
+          "rank": 2,
+          "source": "preventive_maintenance.txt",
+          "chunk_id": "preventive_maintenance.txt_chunk_2",
+          "similarity_score": 0.7119
+        },
+        {
+          "rank": 3,
+          "source": "maintenance_manual.txt",
+          "chunk_id": "maintenance_manual.txt_chunk_5",
+          "similarity_score": 0.6396
+        }
+      ],
+      "answer": "[Offline Context-Only Preview — No LLM API key used]\n\nMost relevant excerpt found in `maintenance_manual.txt` (similarity: 0.7841):\n\n1. Conveyor Belt Inspection Procedure\nBefore beginning any visual or mechanical inspection, verify that the conveyor belt is stopped and isolated according to the Machine Safety Protocol.\n- Inspect the entire belt surface for cracks, cuts, tears, fraying edges, or glazing.\n- Check belt tension using a tension gauge. Proper deflection at the midpoint between idler rollers should be between 1.0% and 1.5% of the span distance.\n\nConfigure GEMINI_API_KEY in `.env` for full synthesized answers."
+    },
+    {
+      "user_query": "What causes unusual machine vibration?",
+      "context_sufficient": true,
+      "mode": "offline_context_preview",
+      "top_source": "troubleshooting.txt",
+      "top_similarity_score": 0.8182,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "troubleshooting.txt",
+          "chunk_id": "troubleshooting.txt_chunk_1",
+          "similarity_score": 0.8182
+        },
+        {
+          "rank": 2,
+          "source": "troubleshooting.txt",
+          "chunk_id": "troubleshooting.txt_chunk_3",
+          "similarity_score": 0.5048
+        },
+        {
+          "rank": 3,
+          "source": "sensor_maintenance.txt",
+          "chunk_id": "sensor_maintenance.txt_chunk_7",
+          "similarity_score": 0.5034
+        }
+      ],
+      "answer": "[Offline Context-Only Preview — No LLM API key used]\n\nMost relevant excerpt found in `troubleshooting.txt` (similarity: 0.8182):\n\n1. Unusual Machine Vibration\nExcessive or unusual vibration is an early warning sign of mechanical wear or misalignment.\nCommon Causes:\n- Loose foundation or mounting bolts on the motor, gearbox, or conveyor frame.\n- Misaligned shaft coupling or skewed conveyor rollers.\n- Worn, cracked, or unlubricated bearings (often accompanied by high-pitched grinding noise).\n- Unbalanced rotating components such as fans, pulleys, or impellers.\n\nConfigure GEMINI_API_KEY in `.env` for full synthesized answers."
+    },
+    {
+      "user_query": "How frequently should bearings be lubricated and components inspected?",
+      "context_sufficient": true,
+      "mode": "offline_context_preview",
+      "top_source": "preventive_maintenance.txt",
+      "top_similarity_score": 0.6335,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "preventive_maintenance.txt",
+          "chunk_id": "preventive_maintenance.txt_chunk_6",
+          "similarity_score": 0.6335
+        },
+        {
+          "rank": 2,
+          "source": "maintenance_manual.txt",
+          "chunk_id": "maintenance_manual.txt_chunk_7",
+          "similarity_score": 0.6029
+        },
+        {
+          "rank": 3,
+          "source": "preventive_maintenance.txt",
+          "chunk_id": "preventive_maintenance.txt_chunk_2",
+          "similarity_score": 0.4686
+        }
+      ],
+      "answer": "[Offline Context-Only Preview — No LLM API key used]\n\nMost relevant excerpt found in `preventive_maintenance.txt` (similarity: 0.6335):\n\n4. Monthly Inspections (Every 200 Operating Hours or 500 Hours for Continuous Lines)\n- Lubricate pillow block, flange, and idler bearings with 2 to 3 strokes of NLGI Grade 2 lithium-complex grease.\n- Check gearbox oil level and color through the sight glass; inspect seals for leaks.\n- Inspect flexible shaft couplings for spider wear, cracking, or offset misalignment.\n- Check torque on motor mounting bolts, conveyor frame anchors, and pulley hubs.\n\nConfigure GEMINI_API_KEY in `.env` for full synthesized answers."
+    },
+    {
+      "user_query": "What mandatory safety steps should I follow before performing repairs?",
+      "context_sufficient": true,
+      "mode": "offline_context_preview",
+      "top_source": "machine_safety.txt",
+      "top_similarity_score": 0.5302,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "machine_safety.txt",
+          "chunk_id": "machine_safety.txt_chunk_7",
+          "similarity_score": 0.5302
+        },
+        {
+          "rank": 2,
+          "source": "maintenance_manual.txt",
+          "chunk_id": "maintenance_manual.txt_chunk_8",
+          "similarity_score": 0.53
+        },
+        {
+          "rank": 3,
+          "source": "machine_safety.txt",
+          "chunk_id": "machine_safety.txt_chunk_1",
+          "similarity_score": 0.5167
+        }
+      ],
+      "answer": "[Offline Context-Only Preview — No LLM API key used]\n\nMost relevant excerpt found in `machine_safety.txt` (similarity: 0.5302):\n\n4. Working Around Conveyors and Moving Parts\n- Keep loose clothing, jewelry, long hair, and lanyards tied back and clear of rollers, belts, pulleys, and gears.\n- Do not cross over, crawl under, or ride on moving conveyor belts.\n- Verify emergency pull-cord switches and E-stop pushbuttons are unobstructed and clearly visible before operation.\n- Machine guards must never be removed while equipment is running.\n\nConfigure GEMINI_API_KEY in `.env` for full synthesized answers."
+    },
+    {
+      "user_query": "How do I troubleshoot a temperature sensor or RTD probe?",
+      "context_sufficient": true,
+      "mode": "offline_context_preview",
+      "top_source": "sensor_maintenance.txt",
+      "top_similarity_score": 0.7851,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "sensor_maintenance.txt",
+          "chunk_id": "sensor_maintenance.txt_chunk_3",
+          "similarity_score": 0.7851
+        },
+        {
+          "rank": 2,
+          "source": "sensor_maintenance.txt",
+          "chunk_id": "sensor_maintenance.txt_chunk_4",
+          "similarity_score": 0.6211
+        },
+        {
+          "rank": 3,
+          "source": "sensor_maintenance.txt",
+          "chunk_id": "sensor_maintenance.txt_chunk_1",
+          "similarity_score": 0.5575
+        }
+      ],
+      "answer": "[Offline Context-Only Preview — No LLM API key used]\n\nMost relevant excerpt found in `sensor_maintenance.txt` (similarity: 0.7851):\n\n2. Temperature Sensors (RTD Pt100 and Thermocouples)\n- Common Failure Symptoms: Reading stuck at minimum/maximum scale (open circuit), sudden erratic spikes, or constant offset compared to actual temperature.\n- Wiring Check: For a 3-wire Pt100 RTD, measure resistance between the sensor leads with power disconnected; at 25°C, a healthy Pt100 reads approximately 109.7 ohms.\n- Calibration Procedure:\n  1. Remove the probe safely after equipment cool-down and LOTO.\n\nConfigure GEMINI_API_KEY in `.env` for full synthesized answers."
+    },
+    {
+      "user_query": "What is the recommended calibration procedure for a Pt100 temperature sensor?",
+      "context_sufficient": true,
+      "mode": "offline_context_preview",
+      "top_source": "sensor_maintenance.txt",
+      "top_similarity_score": 0.7785,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "sensor_maintenance.txt",
+          "chunk_id": "sensor_maintenance.txt_chunk_4",
+          "similarity_score": 0.7785
+        },
+        {
+          "rank": 2,
+          "source": "sensor_maintenance.txt",
+          "chunk_id": "sensor_maintenance.txt_chunk_3",
+          "similarity_score": 0.6676
+        },
+        {
+          "rank": 3,
+          "source": "sensor_maintenance.txt",
+          "chunk_id": "sensor_maintenance.txt_chunk_5",
+          "similarity_score": 0.5619
+        }
+      ],
+      "answer": "[Offline Context-Only Preview — No LLM API key used]\n\nMost relevant excerpt found in `sensor_maintenance.txt` (similarity: 0.7785):\n\n2. Insert the probe into a certified dry-block calibrator (or ice-bath reference at 0°C).\n  3. Record readings at three test points (low, mid, and high operating range, such as 0°C, 50°C, and 100°C).\n  4. Verify deviation is within the allowed tolerance (±0.5°C for Pt100 Class A or ±1.0°C for standard process alarms).\n  5. If out of tolerance, apply a zero/span offset adjustment in the transmitter/PLC or replace the probe.\n\nConfigure GEMINI_API_KEY in `.env` for full synthesized answers."
+    },
+    {
+      "user_query": "What should I do if a motor is overheating and shuts down?",
+      "context_sufficient": true,
+      "mode": "offline_context_preview",
+      "top_source": "troubleshooting.txt",
+      "top_similarity_score": 0.7018,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "troubleshooting.txt",
+          "chunk_id": "troubleshooting.txt_chunk_6",
+          "similarity_score": 0.7018
+        },
+        {
+          "rank": 2,
+          "source": "preventive_maintenance.txt",
+          "chunk_id": "preventive_maintenance.txt_chunk_8",
+          "similarity_score": 0.4689
+        },
+        {
+          "rank": 3,
+          "source": "maintenance_manual.txt",
+          "chunk_id": "maintenance_manual.txt_chunk_3",
+          "similarity_score": 0.4537
+        }
+      ],
+      "answer": "[Offline Context-Only Preview — No LLM API key used]\n\nMost relevant excerpt found in `troubleshooting.txt` (similarity: 0.7018):\n\n3. Motor Overheating and Sudden Shutdown\n- Symptoms: Motor casing too hot to touch (exceeding 80°C surface temperature), tripping thermal overload relay, or burning insulation odor.\n- Immediate Action: Shut down the motor immediately, follow LOTO, and allow at least 30 minutes for cooling before inspection.\n- Common Causes: Blocked cooling vents, failed cooling fan, phase imbalance or single-phasing, shorted windings, seized mechanical load/bearing, or sustained overload.\n\nConfigure GEMINI_API_KEY in `.env` for full synthesized answers."
+    },
+    {
+      "user_query": "What personal protective equipment (PPE) is required near moving conveyors?",
+      "context_sufficient": true,
+      "mode": "offline_context_preview",
+      "top_source": "machine_safety.txt",
+      "top_similarity_score": 0.6486,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "machine_safety.txt",
+          "chunk_id": "machine_safety.txt_chunk_4",
+          "similarity_score": 0.6486
+        },
+        {
+          "rank": 2,
+          "source": "machine_safety.txt",
+          "chunk_id": "machine_safety.txt_chunk_7",
+          "similarity_score": 0.6285
+        },
+        {
+          "rank": 3,
+          "source": "preventive_maintenance.txt",
+          "chunk_id": "preventive_maintenance.txt_chunk_2",
+          "similarity_score": 0.4914
+        }
+      ],
+      "answer": "[Offline Context-Only Preview — No LLM API key used]\n\nMost relevant excerpt found in `machine_safety.txt` (similarity: 0.6486):\n\n2. Personal Protective Equipment (PPE) Requirements\n- Safety glasses or face shield with side shields at all times on the shop floor.\n- Steel-toed, slip-resistant safety boots rated for industrial environments.\n- Cut-resistant gloves when handling belts, sharp guards, or sheet metal (remove loose gloves near rotating shafts).\n- Arc-flash rated gloves, face shield, and flame-resistant (FR) clothing when troubleshooting live electrical panels (authorized electricians only).\n\nConfigure GEMINI_API_KEY in `.env` for full synthesized answers."
+    },
+    {
+      "user_query": "What is the hydraulic fluid viscosity specification for a Boeing 747?",
+      "context_sufficient": false,
+      "mode": "offline_context_preview",
+      "top_source": "maintenance_manual.txt",
+      "top_similarity_score": 0.2481,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "maintenance_manual.txt",
+          "chunk_id": "maintenance_manual.txt_chunk_4",
+          "similarity_score": 0.2481
+        },
+        {
+          "rank": 2,
+          "source": "maintenance_manual.txt",
+          "chunk_id": "maintenance_manual.txt_chunk_0",
+          "similarity_score": 0.2147
+        },
+        {
+          "rank": 3,
+          "source": "preventive_maintenance.txt",
+          "chunk_id": "preventive_maintenance.txt_chunk_7",
+          "similarity_score": 0.2071
+        }
+      ],
+      "answer": "Sufficient information is not available in the knowledge base to answer this question. Please consult the plant supervisor or add the relevant equipment manual to the documents folder."
+    },
+    {
+      "user_query": "Who invented the telephone?",
+      "context_sufficient": false,
+      "mode": "offline_context_preview",
+      "top_source": "preventive_maintenance.txt",
+      "top_similarity_score": 0.1439,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "preventive_maintenance.txt",
+          "chunk_id": "preventive_maintenance.txt_chunk_7",
+          "similarity_score": 0.1439
+        },
+        {
+          "rank": 2,
+          "source": "machine_safety.txt",
+          "chunk_id": "machine_safety.txt_chunk_5",
+          "similarity_score": 0.1319
+        },
+        {
+          "rank": 3,
+          "source": "maintenance_manual.txt",
+          "chunk_id": "maintenance_manual.txt_chunk_6",
+          "similarity_score": 0.0972
+        }
+      ],
+      "answer": "Sufficient information is not available in the knowledge base to answer this question. Please consult the plant supervisor or add the relevant equipment manual to the documents folder."
+    }
+  ]
+}

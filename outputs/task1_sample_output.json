@@ -1,0 +1,169 @@
+{
+  "note": "Generated using the explicit offline rule-based baseline because no GEMINI_API_KEY was set in the environment during automated sample generation. When GEMINI_API_KEY is configured in .env, the exact same Pydantic schema and SQLite workflow execute via ChatGoogleGenerativeAI.",
+  "database_file": "database/maintenance.db",
+  "table_name": "maintenance_complaints",
+  "total_samples": 7,
+  "samples": [
+    {
+      "input": "Motor wiring is damaged.",
+      "mode": "rule_based_baseline",
+      "required_json": {
+        "complaint": "Motor wiring is damaged.",
+        "category": "Electrical",
+        "priority": "High"
+      },
+      "full_details": {
+        "complaint": "Motor wiring is damaged.",
+        "category": "Electrical",
+        "priority": "High",
+        "reason": "Rule-based baseline detected safety hazard, overheating, or equipment downtime indicator.",
+        "recommended_action": "Stop and isolate the equipment using LOTO immediately, then dispatch a priority technician."
+      },
+      "database_record": {
+        "id": 1,
+        "complaint": "Motor wiring is damaged.",
+        "category": "Electrical",
+        "priority": "High",
+        "created_at": "2026-12-25 11:49:57"
+      }
+    },
+    {
+      "input": "Conveyor belt is making unusual noise.",
+      "mode": "rule_based_baseline",
+      "required_json": {
+        "complaint": "Conveyor belt is making unusual noise.",
+        "category": "Mechanical",
+        "priority": "Medium"
+      },
+      "full_details": {
+        "complaint": "Conveyor belt is making unusual noise.",
+        "category": "Mechanical",
+        "priority": "Medium",
+        "reason": "Rule-based baseline matched mechanical issue without immediate shutdown/hazard keywords.",
+        "recommended_action": "Schedule a prompt mechanical inspection to prevent escalation or unplanned downtime."
+      },
+      "database_record": {
+        "id": 2,
+        "complaint": "Conveyor belt is making unusual noise.",
+        "category": "Mechanical",
+        "priority": "Medium",
+        "created_at": "2026-12-25 11:49:57"
+      }
+    },
+    {
+      "input": "Temperature sensor is not responding.",
+      "mode": "rule_based_baseline",
+      "required_json": {
+        "complaint": "Temperature sensor is not responding.",
+        "category": "Sensor",
+        "priority": "Medium"
+      },
+      "full_details": {
+        "complaint": "Temperature sensor is not responding.",
+        "category": "Sensor",
+        "priority": "Medium",
+        "reason": "Rule-based baseline matched sensor issue without immediate shutdown/hazard keywords.",
+        "recommended_action": "Schedule a prompt sensor inspection to prevent escalation or unplanned downtime."
+      },
+      "database_record": {
+        "id": 3,
+        "complaint": "Temperature sensor is not responding.",
+        "category": "Sensor",
+        "priority": "Medium",
+        "created_at": "2026-12-25 11:49:57"
+      }
+    },
+    {
+      "input": "Machine stopped due to overheating.",
+      "mode": "rule_based_baseline",
+      "required_json": {
+        "complaint": "Machine stopped due to overheating.",
+        "category": "Electrical",
+        "priority": "High"
+      },
+      "full_details": {
+        "complaint": "Machine stopped due to overheating.",
+        "category": "Electrical",
+        "priority": "High",
+        "reason": "Rule-based baseline detected safety hazard, overheating, or equipment downtime indicator.",
+        "recommended_action": "Stop and isolate the equipment using LOTO immediately, then dispatch a priority technician."
+      },
+      "database_record": {
+        "id": 4,
+        "complaint": "Machine stopped due to overheating.",
+        "category": "Electrical",
+        "priority": "High",
+        "created_at": "2026-12-25 11:49:57"
+      }
+    },
+    {
+      "input": "Something is wrong with the machine.",
+      "mode": "rule_based_baseline",
+      "required_json": {
+        "complaint": "Something is wrong with the machine.",
+        "category": "Unknown",
+        "priority": "Medium"
+      },
+      "full_details": {
+        "complaint": "Something is wrong with the machine.",
+        "category": "Unknown",
+        "priority": "Medium",
+        "reason": "Complaint lacks specific subsystem keywords; flagged as Unknown for technician triage.",
+        "recommended_action": "Assign a maintenance technician to inspect the machine and gather more fault details."
+      },
+      "database_record": {
+        "id": 5,
+        "complaint": "Something is wrong with the machine.",
+        "category": "Unknown",
+        "priority": "Medium",
+        "created_at": "2026-12-25 11:49:57"
+      }
+    },
+    {
+      "input": "Minor cosmetic paint scratch on the outer guard cover.",
+      "mode": "rule_based_baseline",
+      "required_json": {
+        "complaint": "Minor cosmetic paint scratch on the outer guard cover.",
+        "category": "Unknown",
+        "priority": "Low"
+      },
+      "full_details": {
+        "complaint": "Minor cosmetic paint scratch on the outer guard cover.",
+        "category": "Unknown",
+        "priority": "Low",
+        "reason": "Rule-based baseline detected a minor or routine non-critical maintenance indicator.",
+        "recommended_action": "Schedule inspection and servicing during the next planned maintenance window."
+      },
+      "database_record": {
+        "id": 6,
+        "complaint": "Minor cosmetic paint scratch on the outer guard cover.",
+        "category": "Unknown",
+        "priority": "Low",
+        "created_at": "2026-12-25 11:49:57"
+      }
+    },
+    {
+      "input": "Bearing housing is vibrating loudly during continuous operation.",
+      "mode": "rule_based_baseline",
+      "required_json": {
+        "complaint": "Bearing housing is vibrating loudly during continuous operation.",
+        "category": "Mechanical",
+        "priority": "Medium"
+      },
+      "full_details": {
+        "complaint": "Bearing housing is vibrating loudly during continuous operation.",
+        "category": "Mechanical",
+        "priority": "Medium",
+        "reason": "Rule-based baseline matched mechanical issue without immediate shutdown/hazard keywords.",
+        "recommended_action": "Schedule a prompt mechanical inspection to prevent escalation or unplanned downtime."
+      },
+      "database_record": {
+        "id": 7,
+        "complaint": "Bearing housing is vibrating loudly during continuous operation.",
+        "category": "Mechanical",
+        "priority": "Medium",
+        "created_at": "2026-12-25 11:49:57"
+      }
+    }
+  ]
+}

@@ -1,0 +1,872 @@
+[
+  {
+    "timestamp": "2026-12-25T11:51:54",
+    "user_query": "How do I inspect a conveyor belt?",
+    "mode": "offline_context_preview",
+    "context_sufficient": true,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_1",
+        "similarity_score": 0.7841,
+        "chunk_text": "1. Conveyor Belt Inspection Procedure\nBefore beginning any visual or mechanical inspection, verify that the conveyor belt is stopped and isolated according to the Machine Safety Protocol.\n- Inspect the entire belt surface for cracks, cuts, tears, fraying edges, or glazing.\n- Check belt tension using a tension gauge. Proper deflection at the midpoint between idler rollers should be between 1.0% and 1.5% of the span distance."
+      },
+      {
+        "rank": 2,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_2",
+        "similarity_score": 0.7119,
+        "chunk_text": "2. Daily Inspections (Every Shift / 8 Hours)\n- Visually inspect conveyor belt surface for debris, tears, or mistracking.\n- Listen for unusual grinding, squealing, knocking, or rattling noises during normal operation.\n- Feel (safely, without touching rotating parts) or use an IR thermometer to check motor and bearing housing temperatures (flag anything above 70°C).\n- Test Emergency Stop pushbuttons and conveyor pull-cord switches at shift start."
+      },
+      {
+        "rank": 3,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_5",
+        "similarity_score": 0.6396,
+        "chunk_text": "3. Belt Tension Adjustment Procedure\n- Loosen the take-up bearing housing lock nuts evenly on both sides of the conveyor frame.\n- Turn the tensioning screw one quarter-turn at a time, alternating between left and right sides to keep the pulley square to the belt.\n- After achieving proper tension, run the conveyor empty for 5 minutes and observe belt tracking.\n- If the belt drifts to one side, slightly tighten the take-up screw on the side toward which the belt drifts."
+      }
+    ],
+    "generated_response": "[Offline Context-Only Preview — No LLM API key used]\n\nMost relevant excerpt found in `maintenance_manual.txt` (similarity: 0.7841):\n\n1. Conveyor Belt Inspection Procedure\nBefore beginning any visual or mechanical inspection, verify that the conveyor belt is stopped and isolated according to the Machine Safety Protocol.\n- Inspect the entire belt surface for cracks, cuts, tears, fraying edges, or glazing.\n- Check belt tension using a tension gauge. Proper deflection at the midpoint between idler rollers should be between 1.0% and 1.5% of the span distance.\n\nConfigure GEMINI_API_KEY in `.env` for full synthesized answers."
+  },
+  {
+    "timestamp": "2026-12-25T11:51:54",
+    "user_query": "What causes unusual machine vibration?",
+    "mode": "offline_context_preview",
+    "context_sufficient": true,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "troubleshooting.txt",
+        "chunk_id": "troubleshooting.txt_chunk_1",
+        "similarity_score": 0.8182,
+        "chunk_text": "1. Unusual Machine Vibration\nExcessive or unusual vibration is an early warning sign of mechanical wear or misalignment.\nCommon Causes:\n- Loose foundation or mounting bolts on the motor, gearbox, or conveyor frame.\n- Misaligned shaft coupling or skewed conveyor rollers.\n- Worn, cracked, or unlubricated bearings (often accompanied by high-pitched grinding noise).\n- Unbalanced rotating components such as fans, pulleys, or impellers."
+      },
+      {
+        "rank": 2,
+        "source": "troubleshooting.txt",
+        "chunk_id": "troubleshooting.txt_chunk_3",
+        "similarity_score": 0.5048,
+        "chunk_text": "5. Adjust belt tension to the specified 1.0% to 1.5% midpoint deflection.\n6. If vibration persists above 7.1 mm/s RMS (ISO 10816 Zone C/D threshold), shut down the machine and escalate to a reliability engineer."
+      },
+      {
+        "rank": 3,
+        "source": "sensor_maintenance.txt",
+        "chunk_id": "sensor_maintenance.txt_chunk_7",
+        "similarity_score": 0.5034,
+        "chunk_text": "4. Vibration Sensors (Piezoelectric Accelerometers)\n- Ensure stud-mounted accelerometers are torqued properly to a clean, flat, unpainted metal surface on the bearing housing.\n- Loose mounting causes distorted high-frequency readings.\n- Verify shielded coaxial/twisted-pair cable integrity and check that baseline vibration readings are logged after every bearing replacement."
+      }
+    ],
+    "generated_response": "[Offline Context-Only Preview — No LLM API key used]\n\nMost relevant excerpt found in `troubleshooting.txt` (similarity: 0.8182):\n\n1. Unusual Machine Vibration\nExcessive or unusual vibration is an early warning sign of mechanical wear or misalignment.\nCommon Causes:\n- Loose foundation or mounting bolts on the motor, gearbox, or conveyor frame.\n- Misaligned shaft coupling or skewed conveyor rollers.\n- Worn, cracked, or unlubricated bearings (often accompanied by high-pitched grinding noise).\n- Unbalanced rotating components such as fans, pulleys, or impellers.\n\nConfigure GEMINI_API_KEY in `.env` for full synthesized answers."
+  },
+  {
+    "timestamp": "2026-12-25T11:51:54",
+    "user_query": "How frequently should bearings be lubricated and components inspected?",
+    "mode": "offline_context_preview",
+    "context_sufficient": true,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_6",
+        "similarity_score": 0.6335,
+        "chunk_text": "4. Monthly Inspections (Every 200 Operating Hours or 500 Hours for Continuous Lines)\n- Lubricate pillow block, flange, and idler bearings with 2 to 3 strokes of NLGI Grade 2 lithium-complex grease.\n- Check gearbox oil level and color through the sight glass; inspect seals for leaks.\n- Inspect flexible shaft couplings for spider wear, cracking, or offset misalignment.\n- Check torque on motor mounting bolts, conveyor frame anchors, and pulley hubs."
+      },
+      {
+        "rank": 2,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_7",
+        "similarity_score": 0.6029,
+        "chunk_text": "4. Lubrication Instructions\n- Lubricate pillow block and flange bearings using NLGI Grade 2 lithium-complex grease.\n- Apply 2 to 3 strokes from a calibrated grease gun every 500 operating hours (or monthly for continuous-duty lines).\n- Do not over-lubricate bearings, as excess grease increases internal friction and causes overheating.\n- Wipe grease fittings clean before and after lubrication to prevent dirt contamination."
+      },
+      {
+        "rank": 3,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_2",
+        "similarity_score": 0.4686,
+        "chunk_text": "2. Daily Inspections (Every Shift / 8 Hours)\n- Visually inspect conveyor belt surface for debris, tears, or mistracking.\n- Listen for unusual grinding, squealing, knocking, or rattling noises during normal operation.\n- Feel (safely, without touching rotating parts) or use an IR thermometer to check motor and bearing housing temperatures (flag anything above 70°C).\n- Test Emergency Stop pushbuttons and conveyor pull-cord switches at shift start."
+      }
+    ],
+    "generated_response": "[Offline Context-Only Preview — No LLM API key used]\n\nMost relevant excerpt found in `preventive_maintenance.txt` (similarity: 0.6335):\n\n4. Monthly Inspections (Every 200 Operating Hours or 500 Hours for Continuous Lines)\n- Lubricate pillow block, flange, and idler bearings with 2 to 3 strokes of NLGI Grade 2 lithium-complex grease.\n- Check gearbox oil level and color through the sight glass; inspect seals for leaks.\n- Inspect flexible shaft couplings for spider wear, cracking, or offset misalignment.\n- Check torque on motor mounting bolts, conveyor frame anchors, and pulley hubs.\n\nConfigure GEMINI_API_KEY in `.env` for full synthesized answers."
+  },
+  {
+    "timestamp": "2026-12-25T11:51:54",
+    "user_query": "What mandatory safety steps should I follow before performing repairs?",
+    "mode": "offline_context_preview",
+    "context_sufficient": true,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "machine_safety.txt",
+        "chunk_id": "machine_safety.txt_chunk_7",
+        "similarity_score": 0.5302,
+        "chunk_text": "4. Working Around Conveyors and Moving Parts\n- Keep loose clothing, jewelry, long hair, and lanyards tied back and clear of rollers, belts, pulleys, and gears.\n- Do not cross over, crawl under, or ride on moving conveyor belts.\n- Verify emergency pull-cord switches and E-stop pushbuttons are unobstructed and clearly visible before operation.\n- Machine guards must never be removed while equipment is running."
+      },
+      {
+        "rank": 2,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_8",
+        "similarity_score": 0.53,
+        "chunk_text": "5. Post-Maintenance Return-to-Service\n- Confirm all tools, rags, and spare parts are removed from the machine perimeter.\n- Verify all safety guards, covers, and emergency pull cords are reinstalled and tested.\n- Perform a 10-minute unloaded test run while monitoring for unusual vibration, noise, or elevated temperature.\n- Log the completed maintenance work, parts replaced, and technician signature in the plant maintenance register."
+      },
+      {
+        "rank": 3,
+        "source": "machine_safety.txt",
+        "chunk_id": "machine_safety.txt_chunk_1",
+        "similarity_score": 0.5167,
+        "chunk_text": "1. Mandatory Steps Before Any Repair (Lockout/Tagout - LOTO)\nNEVER perform inspection, cleaning, adjustment, or repair on energized or running machinery.\nFollow the 7-step Lockout/Tagout procedure before starting any maintenance work:\nStep 1: Notify all affected operators and area supervisors that equipment will be shut down.\nStep 2: Shut down the machine using its normal stop control (do not rely solely on emergency stops)."
+      }
+    ],
+    "generated_response": "[Offline Context-Only Preview — No LLM API key used]\n\nMost relevant excerpt found in `machine_safety.txt` (similarity: 0.5302):\n\n4. Working Around Conveyors and Moving Parts\n- Keep loose clothing, jewelry, long hair, and lanyards tied back and clear of rollers, belts, pulleys, and gears.\n- Do not cross over, crawl under, or ride on moving conveyor belts.\n- Verify emergency pull-cord switches and E-stop pushbuttons are unobstructed and clearly visible before operation.\n- Machine guards must never be removed while equipment is running.\n\nConfigure GEMINI_API_KEY in `.env` for full synthesized answers."
+  },
+  {
+    "timestamp": "2026-12-25T11:51:54",
+    "user_query": "How do I troubleshoot a temperature sensor or RTD probe?",
+    "mode": "offline_context_preview",
+    "context_sufficient": true,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "sensor_maintenance.txt",
+        "chunk_id": "sensor_maintenance.txt_chunk_3",
+        "similarity_score": 0.7851,
+        "chunk_text": "2. Temperature Sensors (RTD Pt100 and Thermocouples)\n- Common Failure Symptoms: Reading stuck at minimum/maximum scale (open circuit), sudden erratic spikes, or constant offset compared to actual temperature.\n- Wiring Check: For a 3-wire Pt100 RTD, measure resistance between the sensor leads with power disconnected; at 25°C, a healthy Pt100 reads approximately 109.7 ohms.\n- Calibration Procedure:\n  1. Remove the probe safely after equipment cool-down and LOTO."
+      },
+      {
+        "rank": 2,
+        "source": "sensor_maintenance.txt",
+        "chunk_id": "sensor_maintenance.txt_chunk_4",
+        "similarity_score": 0.6211,
+        "chunk_text": "2. Insert the probe into a certified dry-block calibrator (or ice-bath reference at 0°C).\n  3. Record readings at three test points (low, mid, and high operating range, such as 0°C, 50°C, and 100°C).\n  4. Verify deviation is within the allowed tolerance (±0.5°C for Pt100 Class A or ±1.0°C for standard process alarms).\n  5. If out of tolerance, apply a zero/span offset adjustment in the transmitter/PLC or replace the probe."
+      },
+      {
+        "rank": 3,
+        "source": "sensor_maintenance.txt",
+        "chunk_id": "sensor_maintenance.txt_chunk_1",
+        "similarity_score": 0.5575,
+        "chunk_text": "1. General Sensor Troubleshooting Workflow\nWhen a sensor stops responding or displays erratic readings:\nStep 1: Verify the sensor is physically intact (check for cracked housing, water ingress, or loose mounting bracket).\nStep 2: Check the supply voltage at the sensor terminals (typically 24V DC for industrial proximity and 4–20 mA loop sensors).\nStep 3: Inspect sensor wiring and M12/M8 connectors for corrosion, broken pins, loose screws, or cable pinching."
+      }
+    ],
+    "generated_response": "[Offline Context-Only Preview — No LLM API key used]\n\nMost relevant excerpt found in `sensor_maintenance.txt` (similarity: 0.7851):\n\n2. Temperature Sensors (RTD Pt100 and Thermocouples)\n- Common Failure Symptoms: Reading stuck at minimum/maximum scale (open circuit), sudden erratic spikes, or constant offset compared to actual temperature.\n- Wiring Check: For a 3-wire Pt100 RTD, measure resistance between the sensor leads with power disconnected; at 25°C, a healthy Pt100 reads approximately 109.7 ohms.\n- Calibration Procedure:\n  1. Remove the probe safely after equipment cool-down and LOTO.\n\nConfigure GEMINI_API_KEY in `.env` for full synthesized answers."
+  },
+  {
+    "timestamp": "2026-12-25T11:51:54",
+    "user_query": "What is the recommended calibration procedure for a Pt100 temperature sensor?",
+    "mode": "offline_context_preview",
+    "context_sufficient": true,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "sensor_maintenance.txt",
+        "chunk_id": "sensor_maintenance.txt_chunk_4",
+        "similarity_score": 0.7785,
+        "chunk_text": "2. Insert the probe into a certified dry-block calibrator (or ice-bath reference at 0°C).\n  3. Record readings at three test points (low, mid, and high operating range, such as 0°C, 50°C, and 100°C).\n  4. Verify deviation is within the allowed tolerance (±0.5°C for Pt100 Class A or ±1.0°C for standard process alarms).\n  5. If out of tolerance, apply a zero/span offset adjustment in the transmitter/PLC or replace the probe."
+      },
+      {
+        "rank": 2,
+        "source": "sensor_maintenance.txt",
+        "chunk_id": "sensor_maintenance.txt_chunk_3",
+        "similarity_score": 0.6676,
+        "chunk_text": "2. Temperature Sensors (RTD Pt100 and Thermocouples)\n- Common Failure Symptoms: Reading stuck at minimum/maximum scale (open circuit), sudden erratic spikes, or constant offset compared to actual temperature.\n- Wiring Check: For a 3-wire Pt100 RTD, measure resistance between the sensor leads with power disconnected; at 25°C, a healthy Pt100 reads approximately 109.7 ohms.\n- Calibration Procedure:\n  1. Remove the probe safely after equipment cool-down and LOTO."
+      },
+      {
+        "rank": 3,
+        "source": "sensor_maintenance.txt",
+        "chunk_id": "sensor_maintenance.txt_chunk_5",
+        "similarity_score": 0.5619,
+        "chunk_text": "6. Document calibration date, reference standard serial number, and before/after values.\n- Calibration Frequency: Every 3 months (quarterly) for safety-critical temperature sensors, or annually for non-critical monitoring points."
+      }
+    ],
+    "generated_response": "[Offline Context-Only Preview — No LLM API key used]\n\nMost relevant excerpt found in `sensor_maintenance.txt` (similarity: 0.7785):\n\n2. Insert the probe into a certified dry-block calibrator (or ice-bath reference at 0°C).\n  3. Record readings at three test points (low, mid, and high operating range, such as 0°C, 50°C, and 100°C).\n  4. Verify deviation is within the allowed tolerance (±0.5°C for Pt100 Class A or ±1.0°C for standard process alarms).\n  5. If out of tolerance, apply a zero/span offset adjustment in the transmitter/PLC or replace the probe.\n\nConfigure GEMINI_API_KEY in `.env` for full synthesized answers."
+  },
+  {
+    "timestamp": "2026-12-25T11:51:55",
+    "user_query": "What should I do if a motor is overheating and shuts down?",
+    "mode": "offline_context_preview",
+    "context_sufficient": true,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "troubleshooting.txt",
+        "chunk_id": "troubleshooting.txt_chunk_6",
+        "similarity_score": 0.7018,
+        "chunk_text": "3. Motor Overheating and Sudden Shutdown\n- Symptoms: Motor casing too hot to touch (exceeding 80°C surface temperature), tripping thermal overload relay, or burning insulation odor.\n- Immediate Action: Shut down the motor immediately, follow LOTO, and allow at least 30 minutes for cooling before inspection.\n- Common Causes: Blocked cooling vents, failed cooling fan, phase imbalance or single-phasing, shorted windings, seized mechanical load/bearing, or sustained overload."
+      },
+      {
+        "rank": 2,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_8",
+        "similarity_score": 0.4689,
+        "chunk_text": "5. Quarterly Inspections (Every 3 Months)\n- Perform thermal imaging (infrared thermography) scan on motor control centers, breakers, and terminal connections to detect hot spots.\n- Test and calibrate critical process sensors (RTD temperature probes, thermocouples, pressure transducers).\n- Check electrical cabinet cooling filters and replace if clogged.\n- Measure motor current draw across all three phases and compare against nameplate full-load amps (FLA)."
+      },
+      {
+        "rank": 3,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_3",
+        "similarity_score": 0.4537,
+        "chunk_text": "2. Drive Motor and Gearbox Maintenance\n- Check the drive motor cooling fins and fan shroud; remove any dust or grease obstructing airflow.\n- Inspect motor mounting bolts and coupling guards for tightness and signs of fatigue.\n- Check gearbox oil level through the sight glass; top up only with the approved ISO VG 220 synthetic gear oil if below the minimum mark.\n- Inspect electrical junction boxes for moisture ingress, loose terminal lugs, or discolored insulation."
+      }
+    ],
+    "generated_response": "[Offline Context-Only Preview — No LLM API key used]\n\nMost relevant excerpt found in `troubleshooting.txt` (similarity: 0.7018):\n\n3. Motor Overheating and Sudden Shutdown\n- Symptoms: Motor casing too hot to touch (exceeding 80°C surface temperature), tripping thermal overload relay, or burning insulation odor.\n- Immediate Action: Shut down the motor immediately, follow LOTO, and allow at least 30 minutes for cooling before inspection.\n- Common Causes: Blocked cooling vents, failed cooling fan, phase imbalance or single-phasing, shorted windings, seized mechanical load/bearing, or sustained overload.\n\nConfigure GEMINI_API_KEY in `.env` for full synthesized answers."
+  },
+  {
+    "timestamp": "2026-12-25T11:51:55",
+    "user_query": "What personal protective equipment (PPE) is required near moving conveyors?",
+    "mode": "offline_context_preview",
+    "context_sufficient": true,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "machine_safety.txt",
+        "chunk_id": "machine_safety.txt_chunk_4",
+        "similarity_score": 0.6486,
+        "chunk_text": "2. Personal Protective Equipment (PPE) Requirements\n- Safety glasses or face shield with side shields at all times on the shop floor.\n- Steel-toed, slip-resistant safety boots rated for industrial environments.\n- Cut-resistant gloves when handling belts, sharp guards, or sheet metal (remove loose gloves near rotating shafts).\n- Arc-flash rated gloves, face shield, and flame-resistant (FR) clothing when troubleshooting live electrical panels (authorized electricians only)."
+      },
+      {
+        "rank": 2,
+        "source": "machine_safety.txt",
+        "chunk_id": "machine_safety.txt_chunk_7",
+        "similarity_score": 0.6285,
+        "chunk_text": "4. Working Around Conveyors and Moving Parts\n- Keep loose clothing, jewelry, long hair, and lanyards tied back and clear of rollers, belts, pulleys, and gears.\n- Do not cross over, crawl under, or ride on moving conveyor belts.\n- Verify emergency pull-cord switches and E-stop pushbuttons are unobstructed and clearly visible before operation.\n- Machine guards must never be removed while equipment is running."
+      },
+      {
+        "rank": 3,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_2",
+        "similarity_score": 0.4914,
+        "chunk_text": "2. Daily Inspections (Every Shift / 8 Hours)\n- Visually inspect conveyor belt surface for debris, tears, or mistracking.\n- Listen for unusual grinding, squealing, knocking, or rattling noises during normal operation.\n- Feel (safely, without touching rotating parts) or use an IR thermometer to check motor and bearing housing temperatures (flag anything above 70°C).\n- Test Emergency Stop pushbuttons and conveyor pull-cord switches at shift start."
+      }
+    ],
+    "generated_response": "[Offline Context-Only Preview — No LLM API key used]\n\nMost relevant excerpt found in `machine_safety.txt` (similarity: 0.6486):\n\n2. Personal Protective Equipment (PPE) Requirements\n- Safety glasses or face shield with side shields at all times on the shop floor.\n- Steel-toed, slip-resistant safety boots rated for industrial environments.\n- Cut-resistant gloves when handling belts, sharp guards, or sheet metal (remove loose gloves near rotating shafts).\n- Arc-flash rated gloves, face shield, and flame-resistant (FR) clothing when troubleshooting live electrical panels (authorized electricians only).\n\nConfigure GEMINI_API_KEY in `.env` for full synthesized answers."
+  },
+  {
+    "timestamp": "2026-12-25T11:51:55",
+    "user_query": "What is the hydraulic fluid viscosity specification for a Boeing 747?",
+    "mode": "offline_context_preview",
+    "context_sufficient": false,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_4",
+        "similarity_score": 0.2481,
+        "chunk_text": "- Measure motor winding insulation resistance during scheduled shutdowns using a 500V megohmmeter (minimum acceptable value is 10 megaohms)."
+      },
+      {
+        "rank": 2,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_0",
+        "similarity_score": 0.2147,
+        "chunk_text": "# ==============================================================================\n# OpsFlo AI Developer Intern Assignment - Knowledge Base Document 1\n# Topic: Industrial Machine & Conveyor Belt Maintenance Manual\n# ==============================================================================\n\nDocument Title: Industrial Equipment Maintenance Manual\nEquipment Covered: Industrial Conveyor Belt System (Model CB-400), Induction Motors, and Roller Assemblies\nRevision: 2.1"
+      },
+      {
+        "rank": 3,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_7",
+        "similarity_score": 0.2071,
+        "chunk_text": "- Verify temperature, vibration, and pressure sensor readings against a calibrated handheld reference meter."
+      }
+    ],
+    "generated_response": "Sufficient information is not available in the knowledge base to answer this question. Please consult the plant supervisor or add the relevant equipment manual to the documents folder."
+  },
+  {
+    "timestamp": "2026-12-25T11:51:55",
+    "user_query": "Who invented the telephone?",
+    "mode": "offline_context_preview",
+    "context_sufficient": false,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_7",
+        "similarity_score": 0.1439,
+        "chunk_text": "- Verify temperature, vibration, and pressure sensor readings against a calibrated handheld reference meter."
+      },
+      {
+        "rank": 2,
+        "source": "machine_safety.txt",
+        "chunk_id": "machine_safety.txt_chunk_5",
+        "similarity_score": 0.1319,
+        "chunk_text": "- Hearing protection (earplugs or earmuffs) in areas where noise exceeds 85 dBA."
+      },
+      {
+        "rank": 3,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_6",
+        "similarity_score": 0.0972,
+        "chunk_text": "- Retighten all lock nuts and reinstall protective guards before returning the line to service."
+      }
+    ],
+    "generated_response": "Sufficient information is not available in the knowledge base to answer this question. Please consult the plant supervisor or add the relevant equipment manual to the documents folder."
+  },
+  {
+    "timestamp": "2026-12-25T11:58:00",
+    "user_query": "How do I inspect a conveyor belt?",
+    "mode": "offline_context_preview",
+    "context_sufficient": true,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_1",
+        "similarity_score": 0.7841,
+        "chunk_text": "1. Conveyor Belt Inspection Procedure\nBefore beginning any visual or mechanical inspection, verify that the conveyor belt is stopped and isolated according to the Machine Safety Protocol.\n- Inspect the entire belt surface for cracks, cuts, tears, fraying edges, or glazing.\n- Check belt tension using a tension gauge. Proper deflection at the midpoint between idler rollers should be between 1.0% and 1.5% of the span distance."
+      },
+      {
+        "rank": 2,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_2",
+        "similarity_score": 0.7119,
+        "chunk_text": "2. Daily Inspections (Every Shift / 8 Hours)\n- Visually inspect conveyor belt surface for debris, tears, or mistracking.\n- Listen for unusual grinding, squealing, knocking, or rattling noises during normal operation.\n- Feel (safely, without touching rotating parts) or use an IR thermometer to check motor and bearing housing temperatures (flag anything above 70°C).\n- Test Emergency Stop pushbuttons and conveyor pull-cord switches at shift start."
+      },
+      {
+        "rank": 3,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_5",
+        "similarity_score": 0.6396,
+        "chunk_text": "3. Belt Tension Adjustment Procedure\n- Loosen the take-up bearing housing lock nuts evenly on both sides of the conveyor frame.\n- Turn the tensioning screw one quarter-turn at a time, alternating between left and right sides to keep the pulley square to the belt.\n- After achieving proper tension, run the conveyor empty for 5 minutes and observe belt tracking.\n- If the belt drifts to one side, slightly tighten the take-up screw on the side toward which the belt drifts."
+      }
+    ],
+    "generated_response": "[Offline Context-Only Preview — No LLM API key used]\n\nMost relevant excerpt found in `maintenance_manual.txt` (similarity: 0.7841):\n\n1. Conveyor Belt Inspection Procedure\nBefore beginning any visual or mechanical inspection, verify that the conveyor belt is stopped and isolated according to the Machine Safety Protocol.\n- Inspect the entire belt surface for cracks, cuts, tears, fraying edges, or glazing.\n- Check belt tension using a tension gauge. Proper deflection at the midpoint between idler rollers should be between 1.0% and 1.5% of the span distance.\n\nConfigure GEMINI_API_KEY in `.env` for full synthesized answers."
+  },
+  {
+    "timestamp": "2026-12-25T12:51:39",
+    "user_query": "Who invented the telephone?",
+    "mode": "gemini_llm",
+    "context_sufficient": false,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_7",
+        "similarity_score": 0.1439,
+        "chunk_text": "- Verify temperature, vibration, and pressure sensor readings against a calibrated handheld reference meter."
+      },
+      {
+        "rank": 2,
+        "source": "machine_safety.txt",
+        "chunk_id": "machine_safety.txt_chunk_5",
+        "similarity_score": 0.1319,
+        "chunk_text": "- Hearing protection (earplugs or earmuffs) in areas where noise exceeds 85 dBA."
+      },
+      {
+        "rank": 3,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_6",
+        "similarity_score": 0.0972,
+        "chunk_text": "- Retighten all lock nuts and reinstall protective guards before returning the line to service."
+      }
+    ],
+    "generated_response": "Sufficient information is not available in the knowledge base to answer this question. Please consult the plant supervisor or add the relevant equipment manual to the documents folder."
+  },
+  {
+    "timestamp": "2026-12-25T12:52:13",
+    "user_query": "Who invented the telephone?",
+    "mode": "gemini_llm",
+    "context_sufficient": false,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_7",
+        "similarity_score": 0.1439,
+        "chunk_text": "- Verify temperature, vibration, and pressure sensor readings against a calibrated handheld reference meter."
+      },
+      {
+        "rank": 2,
+        "source": "machine_safety.txt",
+        "chunk_id": "machine_safety.txt_chunk_5",
+        "similarity_score": 0.1319,
+        "chunk_text": "- Hearing protection (earplugs or earmuffs) in areas where noise exceeds 85 dBA."
+      },
+      {
+        "rank": 3,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_6",
+        "similarity_score": 0.0972,
+        "chunk_text": "- Retighten all lock nuts and reinstall protective guards before returning the line to service."
+      }
+    ],
+    "generated_response": "Sufficient information is not available in the knowledge base to answer this question. Please consult the plant supervisor or add the relevant equipment manual to the documents folder."
+  },
+  {
+    "timestamp": "2026-12-25T12:52:16",
+    "user_query": "Who invented the telephone?",
+    "mode": "gemini_llm",
+    "context_sufficient": false,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_7",
+        "similarity_score": 0.1439,
+        "chunk_text": "- Verify temperature, vibration, and pressure sensor readings against a calibrated handheld reference meter."
+      },
+      {
+        "rank": 2,
+        "source": "machine_safety.txt",
+        "chunk_id": "machine_safety.txt_chunk_5",
+        "similarity_score": 0.1319,
+        "chunk_text": "- Hearing protection (earplugs or earmuffs) in areas where noise exceeds 85 dBA."
+      },
+      {
+        "rank": 3,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_6",
+        "similarity_score": 0.0972,
+        "chunk_text": "- Retighten all lock nuts and reinstall protective guards before returning the line to service."
+      }
+    ],
+    "generated_response": "Sufficient information is not available in the knowledge base to answer this question. Please consult the plant supervisor or add the relevant equipment manual to the documents folder."
+  },
+  {
+    "timestamp": "2026-12-25T12:52:19",
+    "user_query": "Who invented the telephone?",
+    "mode": "gemini_llm",
+    "context_sufficient": false,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_7",
+        "similarity_score": 0.1439,
+        "chunk_text": "- Verify temperature, vibration, and pressure sensor readings against a calibrated handheld reference meter."
+      },
+      {
+        "rank": 2,
+        "source": "machine_safety.txt",
+        "chunk_id": "machine_safety.txt_chunk_5",
+        "similarity_score": 0.1319,
+        "chunk_text": "- Hearing protection (earplugs or earmuffs) in areas where noise exceeds 85 dBA."
+      },
+      {
+        "rank": 3,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_6",
+        "similarity_score": 0.0972,
+        "chunk_text": "- Retighten all lock nuts and reinstall protective guards before returning the line to service."
+      }
+    ],
+    "generated_response": "Sufficient information is not available in the knowledge base to answer this question. Please consult the plant supervisor or add the relevant equipment manual to the documents folder."
+  },
+  {
+    "timestamp": "2026-12-25T12:52:23",
+    "user_query": "Who invented the telephone?",
+    "mode": "gemini_llm",
+    "context_sufficient": false,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_7",
+        "similarity_score": 0.1439,
+        "chunk_text": "- Verify temperature, vibration, and pressure sensor readings against a calibrated handheld reference meter."
+      },
+      {
+        "rank": 2,
+        "source": "machine_safety.txt",
+        "chunk_id": "machine_safety.txt_chunk_5",
+        "similarity_score": 0.1319,
+        "chunk_text": "- Hearing protection (earplugs or earmuffs) in areas where noise exceeds 85 dBA."
+      },
+      {
+        "rank": 3,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_6",
+        "similarity_score": 0.0972,
+        "chunk_text": "- Retighten all lock nuts and reinstall protective guards before returning the line to service."
+      }
+    ],
+    "generated_response": "Sufficient information is not available in the knowledge base to answer this question. Please consult the plant supervisor or add the relevant equipment manual to the documents folder."
+  },
+  {
+    "timestamp": "2026-12-25T12:52:26",
+    "user_query": "Who invented the telephone?",
+    "mode": "gemini_llm",
+    "context_sufficient": false,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_7",
+        "similarity_score": 0.1439,
+        "chunk_text": "- Verify temperature, vibration, and pressure sensor readings against a calibrated handheld reference meter."
+      },
+      {
+        "rank": 2,
+        "source": "machine_safety.txt",
+        "chunk_id": "machine_safety.txt_chunk_5",
+        "similarity_score": 0.1319,
+        "chunk_text": "- Hearing protection (earplugs or earmuffs) in areas where noise exceeds 85 dBA."
+      },
+      {
+        "rank": 3,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_6",
+        "similarity_score": 0.0972,
+        "chunk_text": "- Retighten all lock nuts and reinstall protective guards before returning the line to service."
+      }
+    ],
+    "generated_response": "Sufficient information is not available in the knowledge base to answer this question. Please consult the plant supervisor or add the relevant equipment manual to the documents folder."
+  },
+  {
+    "timestamp": "2026-12-25T12:52:39",
+    "user_query": "How do I inspect a conveyor belt?",
+    "mode": "gemini_llm",
+    "context_sufficient": true,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_1",
+        "similarity_score": 0.7841,
+        "chunk_text": "1. Conveyor Belt Inspection Procedure\nBefore beginning any visual or mechanical inspection, verify that the conveyor belt is stopped and isolated according to the Machine Safety Protocol.\n- Inspect the entire belt surface for cracks, cuts, tears, fraying edges, or glazing.\n- Check belt tension using a tension gauge. Proper deflection at the midpoint between idler rollers should be between 1.0% and 1.5% of the span distance."
+      },
+      {
+        "rank": 2,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_2",
+        "similarity_score": 0.7119,
+        "chunk_text": "2. Daily Inspections (Every Shift / 8 Hours)\n- Visually inspect conveyor belt surface for debris, tears, or mistracking.\n- Listen for unusual grinding, squealing, knocking, or rattling noises during normal operation.\n- Feel (safely, without touching rotating parts) or use an IR thermometer to check motor and bearing housing temperatures (flag anything above 70°C).\n- Test Emergency Stop pushbuttons and conveyor pull-cord switches at shift start."
+      },
+      {
+        "rank": 3,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_5",
+        "similarity_score": 0.6396,
+        "chunk_text": "3. Belt Tension Adjustment Procedure\n- Loosen the take-up bearing housing lock nuts evenly on both sides of the conveyor frame.\n- Turn the tensioning screw one quarter-turn at a time, alternating between left and right sides to keep the pulley square to the belt.\n- After achieving proper tension, run the conveyor empty for 5 minutes and observe belt tracking.\n- If the belt drifts to one side, slightly tighten the take-up screw on the side toward which the belt drifts."
+      }
+    ],
+    "generated_response": "Based on the provided context, the conveyor belt inspection procedures are as follows:\n\n*   **Before beginning visual or mechanical inspection:** Verify that the conveyor belt is stopped and isolated according to the Machine Safety Protocol (*maintenance_manual.txt*).\n*   **Visual/Surface Inspection:** \n    *   Inspect the entire belt surface for cracks, cuts, tears, fraying edges, or glazing (*maintenance_manual.txt*).\n    *   Visually inspect the belt surface for debris, tears, or mistracking during daily/shift inspections (*preventive_maintenance.txt*).\n*   **Belt Tension Check:** Check belt tension using a tension gauge, ensuring the proper deflection at the midpoint between idler rollers is between 1.0% and 1.5% of the span distance (*maintenance_manual.txt*)."
+  },
+  {
+    "timestamp": "2026-12-25T12:53:00",
+    "user_query": "How to trip goa?",
+    "mode": "gemini_llm",
+    "context_sufficient": false,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_6",
+        "similarity_score": 0.1868,
+        "chunk_text": "4. Monthly Inspections (Every 200 Operating Hours or 500 Hours for Continuous Lines)\n- Lubricate pillow block, flange, and idler bearings with 2 to 3 strokes of NLGI Grade 2 lithium-complex grease.\n- Check gearbox oil level and color through the sight glass; inspect seals for leaks.\n- Inspect flexible shaft couplings for spider wear, cracking, or offset misalignment.\n- Check torque on motor mounting bolts, conveyor frame anchors, and pulley hubs."
+      },
+      {
+        "rank": 2,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_7",
+        "similarity_score": 0.1661,
+        "chunk_text": "4. Lubrication Instructions\n- Lubricate pillow block and flange bearings using NLGI Grade 2 lithium-complex grease.\n- Apply 2 to 3 strokes from a calibrated grease gun every 500 operating hours (or monthly for continuous-duty lines).\n- Do not over-lubricate bearings, as excess grease increases internal friction and causes overheating.\n- Wipe grease fittings clean before and after lubrication to prevent dirt contamination."
+      },
+      {
+        "rank": 3,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_8",
+        "similarity_score": 0.1635,
+        "chunk_text": "5. Quarterly Inspections (Every 3 Months)\n- Perform thermal imaging (infrared thermography) scan on motor control centers, breakers, and terminal connections to detect hot spots.\n- Test and calibrate critical process sensors (RTD temperature probes, thermocouples, pressure transducers).\n- Check electrical cabinet cooling filters and replace if clogged.\n- Measure motor current draw across all three phases and compare against nameplate full-load amps (FLA)."
+      }
+    ],
+    "generated_response": "Sufficient information is not available in the knowledge base to answer this question. Please consult the plant supervisor or add the relevant equipment manual to the documents folder."
+  },
+  {
+    "timestamp": "2026-12-25T12:53:02",
+    "user_query": "How to trip goa?",
+    "mode": "gemini_llm",
+    "context_sufficient": false,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_6",
+        "similarity_score": 0.1868,
+        "chunk_text": "4. Monthly Inspections (Every 200 Operating Hours or 500 Hours for Continuous Lines)\n- Lubricate pillow block, flange, and idler bearings with 2 to 3 strokes of NLGI Grade 2 lithium-complex grease.\n- Check gearbox oil level and color through the sight glass; inspect seals for leaks.\n- Inspect flexible shaft couplings for spider wear, cracking, or offset misalignment.\n- Check torque on motor mounting bolts, conveyor frame anchors, and pulley hubs."
+      },
+      {
+        "rank": 2,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_7",
+        "similarity_score": 0.1661,
+        "chunk_text": "4. Lubrication Instructions\n- Lubricate pillow block and flange bearings using NLGI Grade 2 lithium-complex grease.\n- Apply 2 to 3 strokes from a calibrated grease gun every 500 operating hours (or monthly for continuous-duty lines).\n- Do not over-lubricate bearings, as excess grease increases internal friction and causes overheating.\n- Wipe grease fittings clean before and after lubrication to prevent dirt contamination."
+      },
+      {
+        "rank": 3,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_8",
+        "similarity_score": 0.1635,
+        "chunk_text": "5. Quarterly Inspections (Every 3 Months)\n- Perform thermal imaging (infrared thermography) scan on motor control centers, breakers, and terminal connections to detect hot spots.\n- Test and calibrate critical process sensors (RTD temperature probes, thermocouples, pressure transducers).\n- Check electrical cabinet cooling filters and replace if clogged.\n- Measure motor current draw across all three phases and compare against nameplate full-load amps (FLA)."
+      }
+    ],
+    "generated_response": "Sufficient information is not available in the knowledge base to answer this question. Please consult the plant supervisor or add the relevant equipment manual to the documents folder."
+  },
+  {
+    "timestamp": "2026-12-25T12:53:08",
+    "user_query": "How to trip goa?",
+    "mode": "gemini_llm",
+    "context_sufficient": false,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_6",
+        "similarity_score": 0.1868,
+        "chunk_text": "4. Monthly Inspections (Every 200 Operating Hours or 500 Hours for Continuous Lines)\n- Lubricate pillow block, flange, and idler bearings with 2 to 3 strokes of NLGI Grade 2 lithium-complex grease.\n- Check gearbox oil level and color through the sight glass; inspect seals for leaks.\n- Inspect flexible shaft couplings for spider wear, cracking, or offset misalignment.\n- Check torque on motor mounting bolts, conveyor frame anchors, and pulley hubs."
+      },
+      {
+        "rank": 2,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_7",
+        "similarity_score": 0.1661,
+        "chunk_text": "4. Lubrication Instructions\n- Lubricate pillow block and flange bearings using NLGI Grade 2 lithium-complex grease.\n- Apply 2 to 3 strokes from a calibrated grease gun every 500 operating hours (or monthly for continuous-duty lines).\n- Do not over-lubricate bearings, as excess grease increases internal friction and causes overheating.\n- Wipe grease fittings clean before and after lubrication to prevent dirt contamination."
+      },
+      {
+        "rank": 3,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_8",
+        "similarity_score": 0.1635,
+        "chunk_text": "5. Quarterly Inspections (Every 3 Months)\n- Perform thermal imaging (infrared thermography) scan on motor control centers, breakers, and terminal connections to detect hot spots.\n- Test and calibrate critical process sensors (RTD temperature probes, thermocouples, pressure transducers).\n- Check electrical cabinet cooling filters and replace if clogged.\n- Measure motor current draw across all three phases and compare against nameplate full-load amps (FLA)."
+      }
+    ],
+    "generated_response": "Sufficient information is not available in the knowledge base to answer this question. Please consult the plant supervisor or add the relevant equipment manual to the documents folder."
+  },
+  {
+    "timestamp": "2026-12-25T12:53:19",
+    "user_query": "How often should sensors be calibrated?",
+    "mode": "gemini_llm",
+    "context_sufficient": true,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "sensor_maintenance.txt",
+        "chunk_id": "sensor_maintenance.txt_chunk_5",
+        "similarity_score": 0.7118,
+        "chunk_text": "6. Document calibration date, reference standard serial number, and before/after values.\n- Calibration Frequency: Every 3 months (quarterly) for safety-critical temperature sensors, or annually for non-critical monitoring points."
+      },
+      {
+        "rank": 2,
+        "source": "sensor_maintenance.txt",
+        "chunk_id": "sensor_maintenance.txt_chunk_4",
+        "similarity_score": 0.4714,
+        "chunk_text": "2. Insert the probe into a certified dry-block calibrator (or ice-bath reference at 0°C).\n  3. Record readings at three test points (low, mid, and high operating range, such as 0°C, 50°C, and 100°C).\n  4. Verify deviation is within the allowed tolerance (±0.5°C for Pt100 Class A or ±1.0°C for standard process alarms).\n  5. If out of tolerance, apply a zero/span offset adjustment in the transmitter/PLC or replace the probe."
+      },
+      {
+        "rank": 3,
+        "source": "sensor_maintenance.txt",
+        "chunk_id": "sensor_maintenance.txt_chunk_1",
+        "similarity_score": 0.4425,
+        "chunk_text": "1. General Sensor Troubleshooting Workflow\nWhen a sensor stops responding or displays erratic readings:\nStep 1: Verify the sensor is physically intact (check for cracked housing, water ingress, or loose mounting bracket).\nStep 2: Check the supply voltage at the sensor terminals (typically 24V DC for industrial proximity and 4–20 mA loop sensors).\nStep 3: Inspect sensor wiring and M12/M8 connectors for corrosion, broken pins, loose screws, or cable pinching."
+      }
+    ],
+    "generated_response": "Based on the provided context, the calibration frequency depends on the criticality of the sensor:\n\n* **Safety-critical temperature sensors:** Every 3 months (quarterly).\n* **Non-critical monitoring points:** Annually.\n\n*(Source: sensor_maintenance.txt)*"
+  },
+  {
+    "timestamp": "2026-12-27T20:48:33",
+    "user_query": "How do I inspect a conveyor belt?",
+    "mode": "gemini_llm",
+    "context_sufficient": true,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_1",
+        "similarity_score": 0.7841,
+        "chunk_text": "1. Conveyor Belt Inspection Procedure\nBefore beginning any visual or mechanical inspection, verify that the conveyor belt is stopped and isolated according to the Machine Safety Protocol.\n- Inspect the entire belt surface for cracks, cuts, tears, fraying edges, or glazing.\n- Check belt tension using a tension gauge. Proper deflection at the midpoint between idler rollers should be between 1.0% and 1.5% of the span distance."
+      },
+      {
+        "rank": 2,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_2",
+        "similarity_score": 0.7119,
+        "chunk_text": "2. Daily Inspections (Every Shift / 8 Hours)\n- Visually inspect conveyor belt surface for debris, tears, or mistracking.\n- Listen for unusual grinding, squealing, knocking, or rattling noises during normal operation.\n- Feel (safely, without touching rotating parts) or use an IR thermometer to check motor and bearing housing temperatures (flag anything above 70°C).\n- Test Emergency Stop pushbuttons and conveyor pull-cord switches at shift start."
+      },
+      {
+        "rank": 3,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_5",
+        "similarity_score": 0.6396,
+        "chunk_text": "3. Belt Tension Adjustment Procedure\n- Loosen the take-up bearing housing lock nuts evenly on both sides of the conveyor frame.\n- Turn the tensioning screw one quarter-turn at a time, alternating between left and right sides to keep the pulley square to the belt.\n- After achieving proper tension, run the conveyor empty for 5 minutes and observe belt tracking.\n- If the belt drifts to one side, slightly tighten the take-up screw on the side toward which the belt drifts."
+      }
+    ],
+    "generated_response": "Based on the provided documents, conveyor belt inspections are covered under two procedures:\n\n**1. General / Mechanical Inspection Procedure (*maintenance_manual.txt*):**\nBefore beginning, verify that the conveyor belt is stopped and isolated according to the Machine Safety Protocol. Then:\n* Inspect the entire belt surface for cracks, cuts, tears, fraying edges, or glazing.\n* Check the belt tension using a tension gauge (proper deflection at the midpoint between idler rollers should be between 1.0% and 1.5% of the span distance).\n\n**2. Daily Inspections / Every Shift (*preventive_maintenance.txt*):**\n* Visually inspect the conveyor belt surface for debris, tears, or mistracking."
+  },
+  {
+    "timestamp": "2026-12-27T20:49:35",
+    "user_query": "Who invented the telephone?",
+    "mode": "offline_context_preview",
+    "context_sufficient": false,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_7",
+        "similarity_score": 0.1439,
+        "chunk_text": "- Verify temperature, vibration, and pressure sensor readings against a calibrated handheld reference meter."
+      },
+      {
+        "rank": 2,
+        "source": "machine_safety.txt",
+        "chunk_id": "machine_safety.txt_chunk_5",
+        "similarity_score": 0.1319,
+        "chunk_text": "- Hearing protection (earplugs or earmuffs) in areas where noise exceeds 85 dBA."
+      },
+      {
+        "rank": 3,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_6",
+        "similarity_score": 0.0972,
+        "chunk_text": "- Retighten all lock nuts and reinstall protective guards before returning the line to service."
+      }
+    ],
+    "generated_response": "Sufficient information is not available in the knowledge base to answer this question. Please consult the plant supervisor or add the relevant equipment manual to the documents folder."
+  },
+  {
+    "timestamp": "2026-12-27T22:45:25",
+    "user_query": "What causes unusual machine vibration?",
+    "mode": "gemini_llm",
+    "context_sufficient": true,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "troubleshooting.txt",
+        "chunk_id": "troubleshooting.txt_chunk_1",
+        "similarity_score": 0.8182,
+        "chunk_text": "1. Unusual Machine Vibration\nExcessive or unusual vibration is an early warning sign of mechanical wear or misalignment.\nCommon Causes:\n- Loose foundation or mounting bolts on the motor, gearbox, or conveyor frame.\n- Misaligned shaft coupling or skewed conveyor rollers.\n- Worn, cracked, or unlubricated bearings (often accompanied by high-pitched grinding noise).\n- Unbalanced rotating components such as fans, pulleys, or impellers."
+      },
+      {
+        "rank": 2,
+        "source": "troubleshooting.txt",
+        "chunk_id": "troubleshooting.txt_chunk_3",
+        "similarity_score": 0.5048,
+        "chunk_text": "5. Adjust belt tension to the specified 1.0% to 1.5% midpoint deflection.\n6. If vibration persists above 7.1 mm/s RMS (ISO 10816 Zone C/D threshold), shut down the machine and escalate to a reliability engineer."
+      },
+      {
+        "rank": 3,
+        "source": "sensor_maintenance.txt",
+        "chunk_id": "sensor_maintenance.txt_chunk_7",
+        "similarity_score": 0.5034,
+        "chunk_text": "4. Vibration Sensors (Piezoelectric Accelerometers)\n- Ensure stud-mounted accelerometers are torqued properly to a clean, flat, unpainted metal surface on the bearing housing.\n- Loose mounting causes distorted high-frequency readings.\n- Verify shielded coaxial/twisted-pair cable integrity and check that baseline vibration readings are logged after every bearing replacement."
+      }
+    ],
+    "generated_response": "Based on the provided context (`troubleshooting.txt`), common causes of unusual machine vibration include:\n\n* Loose foundation or mounting bolts on the motor, gearbox, or conveyor frame.\n* Misaligned shaft coupling or skewed conveyor rollers.\n* Worn, cracked, or unlubricated bearings (often accompanied by high-pitched grinding noise).\n* Unbalanced rotating components such as fans, pulleys, or impellers."
+  },
+  {
+    "timestamp": "2026-12-27T22:45:57",
+    "user_query": "What safety steps must I take before repairs?",
+    "mode": "gemini_llm",
+    "context_sufficient": true,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_8",
+        "similarity_score": 0.5192,
+        "chunk_text": "5. Post-Maintenance Return-to-Service\n- Confirm all tools, rags, and spare parts are removed from the machine perimeter.\n- Verify all safety guards, covers, and emergency pull cords are reinstalled and tested.\n- Perform a 10-minute unloaded test run while monitoring for unusual vibration, noise, or elevated temperature.\n- Log the completed maintenance work, parts replaced, and technician signature in the plant maintenance register."
+      },
+      {
+        "rank": 2,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_4",
+        "similarity_score": 0.5178,
+        "chunk_text": "3. Weekly Inspections (Every 40–50 Operating Hours)\n- Clean dust, oil, and product buildup from motor cooling fins, fan guards, and electrical enclosures.\n- Clean optical and proximity sensor lenses with a dry, lint-free microfiber cloth.\n- Inspect pneumatic air filters and drain accumulated condensate from air receivers.\n- Check belt tracking under full load and inspect scraper blades for wear."
+      },
+      {
+        "rank": 3,
+        "source": "machine_safety.txt",
+        "chunk_id": "machine_safety.txt_chunk_7",
+        "similarity_score": 0.4895,
+        "chunk_text": "4. Working Around Conveyors and Moving Parts\n- Keep loose clothing, jewelry, long hair, and lanyards tied back and clear of rollers, belts, pulleys, and gears.\n- Do not cross over, crawl under, or ride on moving conveyor belts.\n- Verify emergency pull-cord switches and E-stop pushbuttons are unobstructed and clearly visible before operation.\n- Machine guards must never be removed while equipment is running."
+      }
+    ],
+    "generated_response": "Based on the provided context, sufficient information is not available in the knowledge base regarding the specific safety steps to take *before* repairs (the provided text\n outlines safety rules around moving parts, post-maintenance steps, and weekly inspections, but does not detail pre-repair safety protocols)."
+  },
+  {
+    "timestamp": "2026-12-27T22:46:24",
+    "user_query": "What safety steps must I take before repairs?",
+    "mode": "gemini_llm",
+    "context_sufficient": true,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_8",
+        "similarity_score": 0.5192,
+        "chunk_text": "5. Post-Maintenance Return-to-Service\n- Confirm all tools, rags, and spare parts are removed from the machine perimeter.\n- Verify all safety guards, covers, and emergency pull cords are reinstalled and tested.\n- Perform a 10-minute unloaded test run while monitoring for unusual vibration, noise, or elevated temperature.\n- Log the completed maintenance work, parts replaced, and technician signature in the plant maintenance register."
+      },
+      {
+        "rank": 2,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_4",
+        "similarity_score": 0.5178,
+        "chunk_text": "3. Weekly Inspections (Every 40–50 Operating Hours)\n- Clean dust, oil, and product buildup from motor cooling fins, fan guards, and electrical enclosures.\n- Clean optical and proximity sensor lenses with a dry, lint-free microfiber cloth.\n- Inspect pneumatic air filters and drain accumulated condensate from air receivers.\n- Check belt tracking under full load and inspect scraper blades for wear."
+      },
+      {
+        "rank": 3,
+        "source": "machine_safety.txt",
+        "chunk_id": "machine_safety.txt_chunk_7",
+        "similarity_score": 0.4895,
+        "chunk_text": "4. Working Around Conveyors and Moving Parts\n- Keep loose clothing, jewelry, long hair, and lanyards tied back and clear of rollers, belts, pulleys, and gears.\n- Do not cross over, crawl under, or ride on moving conveyor belts.\n- Verify emergency pull-cord switches and E-stop pushbuttons are unobstructed and clearly visible before operation.\n- Machine guards must never be removed while equipment is running."
+      }
+    ],
+    "generated_response": "Based on the provided context, sufficient information is not available in the knowledge base regarding safety steps to take *before* repairs (pre-maintenance safety steps). The provided documents only detail safety measures for working around moving parts (`machine_safety.txt`) and return-to-service steps after maintenance (`maintenance_manual.txt`)."
+  },
+  {
+    "timestamp": "2026-12-27T22:46:48",
+    "user_query": "Who invented the telephone?",
+    "mode": "gemini_llm",
+    "context_sufficient": false,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "preventive_maintenance.txt",
+        "chunk_id": "preventive_maintenance.txt_chunk_7",
+        "similarity_score": 0.1439,
+        "chunk_text": "- Verify temperature, vibration, and pressure sensor readings against a calibrated handheld reference meter."
+      },
+      {
+        "rank": 2,
+        "source": "machine_safety.txt",
+        "chunk_id": "machine_safety.txt_chunk_5",
+        "similarity_score": 0.1319,
+        "chunk_text": "- Hearing protection (earplugs or earmuffs) in areas where noise exceeds 85 dBA."
+      },
+      {
+        "rank": 3,
+        "source": "maintenance_manual.txt",
+        "chunk_id": "maintenance_manual.txt_chunk_6",
+        "similarity_score": 0.0972,
+        "chunk_text": "- Retighten all lock nuts and reinstall protective guards before returning the line to service."
+      }
+    ],
+    "generated_response": "Sufficient information is not available in the knowledge base to answer this question. Please consult the plant supervisor or add the relevant equipment manual to the documents folder."
+  },
+  {
+    "timestamp": "2026-12-27T22:47:07",
+    "user_query": "How often should sensors be calibrated?",
+    "mode": "gemini_llm",
+    "context_sufficient": true,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source": "sensor_maintenance.txt",
+        "chunk_id": "sensor_maintenance.txt_chunk_5",
+        "similarity_score": 0.7118,
+        "chunk_text": "6. Document calibration date, reference standard serial number, and before/after values.\n- Calibration Frequency: Every 3 months (quarterly) for safety-critical temperature sensors, or annually for non-critical monitoring points."
+      },
+      {
+        "rank": 2,
+        "source": "sensor_maintenance.txt",
+        "chunk_id": "sensor_maintenance.txt_chunk_4",
+        "similarity_score": 0.4714,
+        "chunk_text": "2. Insert the probe into a certified dry-block calibrator (or ice-bath reference at 0°C).\n  3. Record readings at three test points (low, mid, and high operating range, such as 0°C, 50°C, and 100°C).\n  4. Verify deviation is within the allowed tolerance (±0.5°C for Pt100 Class A or ±1.0°C for standard process alarms).\n  5. If out of tolerance, apply a zero/span offset adjustment in the transmitter/PLC or replace the probe."
+      },
+      {
+        "rank": 3,
+        "source": "sensor_maintenance.txt",
+        "chunk_id": "sensor_maintenance.txt_chunk_1",
+        "similarity_score": 0.4425,
+        "chunk_text": "1. General Sensor Troubleshooting Workflow\nWhen a sensor stops responding or displays erratic readings:\nStep 1: Verify the sensor is physically intact (check for cracked housing, water ingress, or loose mounting bracket).\nStep 2: Check the supply voltage at the sensor terminals (typically 24V DC for industrial proximity and 4–20 mA loop sensors).\nStep 3: Inspect sensor wiring and M12/M8 connectors for corrosion, broken pins, loose screws, or cable pinching."
+      }
+    ],
+    "generated_response": "Based on the provided document, the calibration frequency depends on the criticality of the sensor:\n\n* **Safety-critical temperature sensors:** Every 3 months (quarterly)\n* **Non-critical monitoring points:** Annually\n\nSource: `sensor_maintenance.txt`"
+  }
+]
