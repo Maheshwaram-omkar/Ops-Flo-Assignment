@@ -1,0 +1,28 @@
+# ==============================================================================
+# OpsFlo AI Developer Intern Assignment - Python Dependencies
+# Python 3.10+ (tested on Python 3.13)
+# ==============================================================================
+
+# Core UI & Data Processing
+streamlit>=1.45.0
+numpy>=2.0.0
+pandas>=2.2.0
+
+# Validation & Environment Management
+pydantic>=2.10.0
+python-dotenv>=1.0.1
+
+# LLM & RAG Framework (LangChain + Gemini)
+langchain>=0.3.20
+langchain-core>=0.3.50
+langchain-community>=0.3.20
+langchain-text-splitters>=0.3.7
+langchain-chroma>=0.2.2
+langchain-google-genai>=2.1.0
+
+# Vector Database & Local Embeddings
+chromadb>=0.6.3
+sentence-transformers>=3.4.0
+
+# Automated Testing
+pytest>=8.3.0

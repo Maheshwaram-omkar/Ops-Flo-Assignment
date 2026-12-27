@@ -1,0 +1,32 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables & secrets (NEVER commit API keys!)
+.env
+*.env
+!.env.example
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local runtime artifacts (regenerated automatically)
+vector_db/*
+!vector_db/.gitkeep
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

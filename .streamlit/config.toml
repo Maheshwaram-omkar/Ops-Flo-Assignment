@@ -1,0 +1,61 @@
+# OpsFlo Industrial AI Dashboard — Streamlit Theme Configuration
+# Dual-mode (light & dark) so users can toggle appearance in Streamlit Settings.
+
+[theme]
+baseRadius = "8px"
+buttonRadius = "8px"
+font = "sans-serif"
+baseFontSize = 15
+paddingTop = "1.25rem"
+paddingBottom = "2rem"
+metricValueFontSize = "1.85rem"
+metricValueFontWeight = 700
+linkUnderline = false
+
+[theme.light]
+primaryColor = "#1D4ED8"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+borderColor = "#CBD5E1"
+linkColor = "#1D4ED8"
+codeBackgroundColor = "#F1F5F9"
+codeTextColor = "#0F172A"
+dataframeHeaderBackgroundColor = "#0F172A"
+dataframeHeaderTextColor = "#FFFFFF"
+dataframeBorderColor = "#CBD5E1"
+chartCategoricalColors = ["#1D4ED8", "#0F766E", "#B45309", "#B91C1C", "#475569"]
+
+[theme.light.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F5F9"
+textColor = "#0F172A"
+borderColor = "#CBD5E1"
+primaryColor = "#1D4ED8"
+linkColor = "#1D4ED8"
+codeBackgroundColor = "#E2E8F0"
+codeTextColor = "#0F172A"
+
+[theme.dark]
+primaryColor = "#3B82F6"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#111827"
+textColor = "#F1F5F9"
+borderColor = "#334155"
+linkColor = "#60A5FA"
+codeBackgroundColor = "#1E293B"
+codeTextColor = "#F1F5F9"
+dataframeHeaderBackgroundColor = "#1E293B"
+dataframeHeaderTextColor = "#F8FAFC"
+dataframeBorderColor = "#334155"
+chartCategoricalColors = ["#60A5FA", "#2DD4BF", "#FBBF24", "#F87171", "#94A3B8"]
+
+[theme.dark.sidebar]
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#F1F5F9"
+borderColor = "#334155"
+primaryColor = "#3B82F6"
+linkColor = "#60A5FA"
+codeBackgroundColor = "#1E293B"
+codeTextColor = "#F1F5F9"
