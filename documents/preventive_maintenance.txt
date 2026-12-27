@@ -1,0 +1,44 @@
+# ==============================================================================
+# OpsFlo AI Developer Intern Assignment - Knowledge Base Document 4
+# Topic: Preventive Maintenance Schedule & Checklist
+# ==============================================================================
+
+Document Title: Preventive Maintenance (PM) Schedule & Inspection Frequencies
+Scope: Standard Plant Assets (Conveyors, Motors, Gearboxes, Sensors, Safety Systems)
+Revision: 2.4
+
+1. Overview of Preventive Maintenance
+Preventive maintenance reduces unplanned downtime, extends equipment service life, improves operator safety, and lowers emergency repair costs. All tasks below must follow scheduled intervals and be recorded in the CMMS (Computerized Maintenance Management System).
+
+2. Daily Inspections (Every Shift / 8 Hours)
+- Visually inspect conveyor belt surface for debris, tears, or mistracking.
+- Listen for unusual grinding, squealing, knocking, or rattling noises during normal operation.
+- Feel (safely, without touching rotating parts) or use an IR thermometer to check motor and bearing housing temperatures (flag anything above 70°C).
+- Test Emergency Stop pushbuttons and conveyor pull-cord switches at shift start.
+- Check control panel indicator lights and verify no active fault or warning alarms are displayed.
+
+3. Weekly Inspections (Every 40–50 Operating Hours)
+- Clean dust, oil, and product buildup from motor cooling fins, fan guards, and electrical enclosures.
+- Clean optical and proximity sensor lenses with a dry, lint-free microfiber cloth.
+- Inspect pneumatic air filters and drain accumulated condensate from air receivers.
+- Check belt tracking under full load and inspect scraper blades for wear.
+- Verify drive belt/chain deflection and check for abnormal belt dust (indicates pulley misalignment).
+
+4. Monthly Inspections (Every 200 Operating Hours or 500 Hours for Continuous Lines)
+- Lubricate pillow block, flange, and idler bearings with 2 to 3 strokes of NLGI Grade 2 lithium-complex grease.
+- Check gearbox oil level and color through the sight glass; inspect seals for leaks.
+- Inspect flexible shaft couplings for spider wear, cracking, or offset misalignment.
+- Check torque on motor mounting bolts, conveyor frame anchors, and pulley hubs.
+- Verify temperature, vibration, and pressure sensor readings against a calibrated handheld reference meter.
+
+5. Quarterly Inspections (Every 3 Months)
+- Perform thermal imaging (infrared thermography) scan on motor control centers, breakers, and terminal connections to detect hot spots.
+- Test and calibrate critical process sensors (RTD temperature probes, thermocouples, pressure transducers).
+- Check electrical cabinet cooling filters and replace if clogged.
+- Measure motor current draw across all three phases and compare against nameplate full-load amps (FLA).
+
+6. Annual Overhaul (Every 12 Months)
+- Drain, flush, and refill gearbox lubricant with fresh ISO VG 220 synthetic gear oil.
+- Perform insulation resistance (megger) testing on all critical drive motors above 5 kW.
+- Replace worn conveyor belt splice joints, cracked pulley lagging, and aging elastomer couplings.
+- Review annual failure history logs and update PM frequencies based on observed wear trends.

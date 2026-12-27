@@ -1,0 +1,42 @@
+# ==============================================================================
+# OpsFlo AI Developer Intern Assignment - Knowledge Base Document 5
+# Topic: Industrial Sensor Maintenance, Troubleshooting & Calibration
+# ==============================================================================
+
+Document Title: Industrial Sensor Troubleshooting & Calibration Manual
+Sensors Covered: Temperature (RTD/Thermocouple), Vibration (Accelerometer), Proximity, and Pressure Sensors
+Revision: 1.5
+
+1. General Sensor Troubleshooting Workflow
+When a sensor stops responding or displays erratic readings:
+Step 1: Verify the sensor is physically intact (check for cracked housing, water ingress, or loose mounting bracket).
+Step 2: Check the supply voltage at the sensor terminals (typically 24V DC for industrial proximity and 4–20 mA loop sensors).
+Step 3: Inspect sensor wiring and M12/M8 connectors for corrosion, broken pins, loose screws, or cable pinching.
+Step 4: Confirm the sensor signal wire is shielded and routed away from high-voltage motor power cables to prevent electromagnetic interference (EMI).
+Step 5: Compare the PLC/HMI reading against a calibrated handheld reference instrument.
+Step 6: Replace the sensor if power, wiring, and mounting are verified good but output remains frozen, out-of-range, or drifted.
+
+2. Temperature Sensors (RTD Pt100 and Thermocouples)
+- Common Failure Symptoms: Reading stuck at minimum/maximum scale (open circuit), sudden erratic spikes, or constant offset compared to actual temperature.
+- Wiring Check: For a 3-wire Pt100 RTD, measure resistance between the sensor leads with power disconnected; at 25°C, a healthy Pt100 reads approximately 109.7 ohms.
+- Calibration Procedure:
+  1. Remove the probe safely after equipment cool-down and LOTO.
+  2. Insert the probe into a certified dry-block calibrator (or ice-bath reference at 0°C).
+  3. Record readings at three test points (low, mid, and high operating range, such as 0°C, 50°C, and 100°C).
+  4. Verify deviation is within the allowed tolerance (±0.5°C for Pt100 Class A or ±1.0°C for standard process alarms).
+  5. If out of tolerance, apply a zero/span offset adjustment in the transmitter/PLC or replace the probe.
+  6. Document calibration date, reference standard serial number, and before/after values.
+- Calibration Frequency: Every 3 months (quarterly) for safety-critical temperature sensors, or annually for non-critical monitoring points.
+
+3. Inductive and Optical Proximity Sensors
+- Common Failure Symptoms: Missed part counts, false triggers, or LED indicator staying permanently ON or OFF.
+- Troubleshooting: Clean dust, oil, or metal shavings from the sensing face with a dry lint-free cloth. Verify sensing gap distance matches the datasheet (typically 2–8 mm for inductive sensors). Ensure the target metal matches the rated reduction factor.
+
+4. Vibration Sensors (Piezoelectric Accelerometers)
+- Ensure stud-mounted accelerometers are torqued properly to a clean, flat, unpainted metal surface on the bearing housing.
+- Loose mounting causes distorted high-frequency readings.
+- Verify shielded coaxial/twisted-pair cable integrity and check that baseline vibration readings are logged after every bearing replacement.
+
+5. Pressure Sensors (4–20 mA Transducers)
+- If reading shows below 3.8 mA or above 21 mA, treat as a fault condition (broken wire, power loss, or failed diaphragm).
+- Isolate the pressure tap valve and bleed pressure before removing a transducer. Never blow compressed air directly into a low-range sensor port.

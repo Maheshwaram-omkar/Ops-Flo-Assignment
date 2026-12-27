@@ -1,0 +1,41 @@
+# ==============================================================================
+# OpsFlo AI Developer Intern Assignment - Knowledge Base Document 3
+# Topic: Equipment Troubleshooting Guide
+# ==============================================================================
+
+Document Title: Industrial Equipment Troubleshooting Guide
+Equipment Covered: Conveyors, Electric Motors, Bearings, and Drive Trains
+Revision: 1.9
+
+1. Unusual Machine Vibration
+Excessive or unusual vibration is an early warning sign of mechanical wear or misalignment.
+Common Causes:
+- Loose foundation or mounting bolts on the motor, gearbox, or conveyor frame.
+- Misaligned shaft coupling or skewed conveyor rollers.
+- Worn, cracked, or unlubricated bearings (often accompanied by high-pitched grinding noise).
+- Unbalanced rotating components such as fans, pulleys, or impellers.
+- Improper conveyor belt tension (too loose causes slapping; too tight stresses shafts and bearings).
+Recommended Corrective Actions:
+1. Perform full LOTO before physically inspecting moving parts.
+2. Check and torque all mounting bolts, baseplates, and anchor fasteners to manufacturer specification.
+3. Inspect bearings for play, roughness, grease leakage, or overheating; replace damaged bearings immediately.
+4. Realign shaft couplings and check conveyor pulley squareness and roller alignment.
+5. Adjust belt tension to the specified 1.0% to 1.5% midpoint deflection.
+6. If vibration persists above 7.1 mm/s RMS (ISO 10816 Zone C/D threshold), shut down the machine and escalate to a reliability engineer.
+
+2. Conveyor Belt Noise, Slipping, and Tracking Drift
+- Squealing noise on startup: Usually caused by low belt tension or oil/water contamination on the drive pulley. Clean the pulley lagging and adjust belt tension.
+- Scraping or rubbing noise: Check for belt tracking off-center and rubbing against the side frame, or seized idler rollers.
+- Thumping or rhythmic knocking: Inspect belt splice joints, damaged roller shells, or material jammed beneath the belt.
+- Belt slipping under load: Verify drive pulley lagging wear, reduce overload feed rate, check belt tension, and inspect the drive motor current draw.
+
+3. Motor Overheating and Sudden Shutdown
+- Symptoms: Motor casing too hot to touch (exceeding 80°C surface temperature), tripping thermal overload relay, or burning insulation odor.
+- Immediate Action: Shut down the motor immediately, follow LOTO, and allow at least 30 minutes for cooling before inspection.
+- Common Causes: Blocked cooling vents, failed cooling fan, phase imbalance or single-phasing, shorted windings, seized mechanical load/bearing, or sustained overload.
+- Corrective Checks: Clear dust from cooling fins, verify supply voltage balance across all three phases, check bearing spin freely with power disconnected, and measure winding resistance before restarting.
+
+4. Abnormal Electrical Faults
+- Intermittent tripping of circuit breakers: Inspect wiring insulation for abrasion, moisture, or rodent damage. Check motor starter contacts for pitting.
+- Control panel unresponsive: Verify main disconnect position, control transformer fuse, E-stop circuit continuity, and 24V DC power supply output.
+- Do not repeatedly reset a tripped overload or breaker without first identifying and fixing the root cause.

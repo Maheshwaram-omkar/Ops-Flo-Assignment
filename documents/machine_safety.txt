@@ -1,0 +1,44 @@
+# ==============================================================================
+# OpsFlo AI Developer Intern Assignment - Knowledge Base Document 2
+# Topic: Machine Safety Instructions & Lockout/Tagout (LOTO)
+# ==============================================================================
+
+Document Title: Industrial Machine Safety & Repair Protocol
+Scope: Mandatory Safety Procedures for All Maintenance Personnel
+Revision: 3.0
+
+1. Mandatory Steps Before Any Repair (Lockout/Tagout - LOTO)
+NEVER perform inspection, cleaning, adjustment, or repair on energized or running machinery.
+Follow the 7-step Lockout/Tagout procedure before starting any maintenance work:
+Step 1: Notify all affected operators and area supervisors that equipment will be shut down.
+Step 2: Shut down the machine using its normal stop control (do not rely solely on emergency stops).
+Step 3: Isolate all energy sources, including electrical disconnects, pneumatic air valves, and hydraulic isolation valves.
+Step 4: Apply your personal safety padlock and clearly labeled danger tag to each energy-isolating device.
+Step 5: Release or block all stored residual energy (bleed air lines, lower suspended loads, allow rotating parts to stop completely, and let hot surfaces cool down).
+Step 6: Verify zero-energy state by attempting to restart the machine with the local start button and testing electrical terminals with a calibrated voltage tester (Test-Before-Touch).
+Step 7: Confirm the start button returns to the off/safe position before beginning repair work.
+
+2. Personal Protective Equipment (PPE) Requirements
+- Safety glasses or face shield with side shields at all times on the shop floor.
+- Steel-toed, slip-resistant safety boots rated for industrial environments.
+- Cut-resistant gloves when handling belts, sharp guards, or sheet metal (remove loose gloves near rotating shafts).
+- Arc-flash rated gloves, face shield, and flame-resistant (FR) clothing when troubleshooting live electrical panels (authorized electricians only).
+- Hearing protection (earplugs or earmuffs) in areas where noise exceeds 85 dBA.
+
+3. Electrical Safety Rules
+- Only licensed or plant-authorized electrical technicians may open high-voltage enclosures or test energized circuits above 50 volts.
+- Never bypass interlock switches, circuit breakers, ground wires, or overload relays.
+- Immediately de-energize equipment and report any burning smell, smoke, arcing, sparking, or exposed/damaged wiring.
+- Keep a Class C or CO2 fire extinguisher accessible near motor control centers; never use water on electrical fires.
+
+4. Working Around Conveyors and Moving Parts
+- Keep loose clothing, jewelry, long hair, and lanyards tied back and clear of rollers, belts, pulleys, and gears.
+- Do not cross over, crawl under, or ride on moving conveyor belts.
+- Verify emergency pull-cord switches and E-stop pushbuttons are unobstructed and clearly visible before operation.
+- Machine guards must never be removed while equipment is running.
+
+5. Emergency Response
+- If an injury or hazardous condition occurs, press the nearest Emergency Stop (E-stop) button immediately.
+- Alert the floor supervisor and plant safety officer via radio or alarm station.
+- Do not move an injured person unless there is an immediate life-threatening hazard such as fire or arc flash.
+- Secure the area and wait for authorized emergency responders before resetting the equipment.

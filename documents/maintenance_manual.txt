@@ -1,0 +1,43 @@
+# ==============================================================================
+# OpsFlo AI Developer Intern Assignment - Knowledge Base Document 1
+# Topic: Industrial Machine & Conveyor Belt Maintenance Manual
+# ==============================================================================
+
+Document Title: Industrial Equipment Maintenance Manual
+Equipment Covered: Industrial Conveyor Belt System (Model CB-400), Induction Motors, and Roller Assemblies
+Revision: 2.1
+
+1. Conveyor Belt Inspection Procedure
+Before beginning any visual or mechanical inspection, verify that the conveyor belt is stopped and isolated according to the Machine Safety Protocol.
+- Inspect the entire belt surface for cracks, cuts, tears, fraying edges, or glazing.
+- Check belt tension using a tension gauge. Proper deflection at the midpoint between idler rollers should be between 1.0% and 1.5% of the span distance.
+- Inspect all carrier and return rollers for smooth rotation, flat spots, or buildup of debris.
+- Verify roller alignment using a straightedge or laser alignment tool to prevent belt tracking drift.
+- Examine splice joints and mechanical fasteners for looseness, separation, or corrosion.
+- Clean accumulated dust, oil, and material spillage from pulleys, scrapers, and transfer chutes.
+
+2. Drive Motor and Gearbox Maintenance
+- Check the drive motor cooling fins and fan shroud; remove any dust or grease obstructing airflow.
+- Inspect motor mounting bolts and coupling guards for tightness and signs of fatigue.
+- Check gearbox oil level through the sight glass; top up only with the approved ISO VG 220 synthetic gear oil if below the minimum mark.
+- Inspect electrical junction boxes for moisture ingress, loose terminal lugs, or discolored insulation.
+- Measure motor winding insulation resistance during scheduled shutdowns using a 500V megohmmeter (minimum acceptable value is 10 megaohms).
+
+3. Belt Tension Adjustment Procedure
+- Loosen the take-up bearing housing lock nuts evenly on both sides of the conveyor frame.
+- Turn the tensioning screw one quarter-turn at a time, alternating between left and right sides to keep the pulley square to the belt.
+- After achieving proper tension, run the conveyor empty for 5 minutes and observe belt tracking.
+- If the belt drifts to one side, slightly tighten the take-up screw on the side toward which the belt drifts.
+- Retighten all lock nuts and reinstall protective guards before returning the line to service.
+
+4. Lubrication Instructions
+- Lubricate pillow block and flange bearings using NLGI Grade 2 lithium-complex grease.
+- Apply 2 to 3 strokes from a calibrated grease gun every 500 operating hours (or monthly for continuous-duty lines).
+- Do not over-lubricate bearings, as excess grease increases internal friction and causes overheating.
+- Wipe grease fittings clean before and after lubrication to prevent dirt contamination.
+
+5. Post-Maintenance Return-to-Service
+- Confirm all tools, rags, and spare parts are removed from the machine perimeter.
+- Verify all safety guards, covers, and emergency pull cords are reinstalled and tested.
+- Perform a 10-minute unloaded test run while monitoring for unusual vibration, noise, or elevated temperature.
+- Log the completed maintenance work, parts replaced, and technician signature in the plant maintenance register.
